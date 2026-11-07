@@ -1,0 +1,20 @@
+### Getting started
+- [Home](Home)
+- [Known issues](known-issues)
+
+### User guides
+- [Getting started](userguide-getting-started)
+- [Obs](userguide-obs)
+- [Tavern](userguide-tavern)
+- [Configuration](userguide-configuration)
+- [Settings](userguide-settings)
+
+### API
+- [Automations](api-automations)
+
+### Architecture
+- [Automations](architecture-automations)
+
+### Design system
+- [Components](design-components)
+- [Tokens](design-tokens)
