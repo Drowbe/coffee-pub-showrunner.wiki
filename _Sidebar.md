@@ -5,7 +5,7 @@
 ### User guides
 - [Getting started](userguide-getting-started)
 - [Obs](userguide-obs)
-- [Tavern](userguide-tavern)
+- [Chameleon](userguide-chameleon)
 - [Configuration](userguide-configuration)
 - [Settings](userguide-settings)
 

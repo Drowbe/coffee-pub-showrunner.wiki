@@ -21,7 +21,7 @@ hardware; see [Known issues](known-issues).
   the edge dock, keyboard shortcuts, Retina displays.
 - [Windows and regions as OBS sources](userguide-obs) -- connecting to OBS, the
   whole-window source, and cropping part of a window into its own source.
-- [Coffee Pub Chameleon in OBS](userguide-tavern) -- publishing the party as OBS
+- [Coffee Pub Chameleon in OBS](userguide-chameleon) -- publishing the party as OBS
   sources.
 - [Configuration file reference](userguide-configuration) -- the config.json
   shape, field by field.
