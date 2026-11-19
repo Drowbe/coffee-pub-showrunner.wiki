@@ -33,21 +33,23 @@ hardware; see [Known issues](known-issues).
 
 ## Screenshots
 
-![The edge dock with live game thumbnails](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-dock.png)
+![Profiles: a saved setup for each kind of recording](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-profiles.png)
 
-![OBS with Showrunner's window source and Chameleon participants](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-obs-live.png)
+![OBS follows the profile: an OBS profile and scene collection for each Showrunner profile](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-obs-profile.png)
 
-![Connection status and the activity log](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-connections.png)
+![Chameleon: each player becomes an OBS source, with audio filters added](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-chameleon.png)
 
-![A window's settings and its OBS source](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-window.png)
+![Automations: rule sets that run a numbered sequence when an event arrives](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-automations.png)
 
-![A region cropped out of a window](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-regions.png)
+![YouTube: connect once, then upload the recording from a rule set](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-youtube.png)
 
-![Coffee Pub Chameleon participants as OBS sources](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-chameleon.png)
+![A window: a game page captured by OBS as its own source](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-window.png)
 
-![Automations rule sets and the recording filename](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-automations.png)
+![Status: every connection and what Showrunner just did](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-status.png)
 
-![YouTube upload settings](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-youtube.png)
+![OBS with the Showrunner window source and the Chameleon participants live](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-obs-live.png)
+
+![The edge dock with live thumbnails](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-dock.png)
 
 See the [repository README](https://github.com/Drowbe/coffee-pub-showrunner) for requirements and
 how to get the app.
