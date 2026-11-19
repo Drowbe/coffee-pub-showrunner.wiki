@@ -31,5 +31,23 @@ hardware; see [Known issues](known-issues).
 - [Design tokens](design-tokens) and [Design components](design-components)
   -- the control panel's own colors, layout tokens, and reusable UI patterns.
 
+## Screenshots
+
+![The edge dock with live game thumbnails](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-dock.png)
+
+![OBS with Showrunner's window source and Chameleon participants](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-obs-live.png)
+
+![Connection status and the activity log](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-connections.png)
+
+![A window's settings and its OBS source](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-window.png)
+
+![A region cropped out of a window](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-regions.png)
+
+![Coffee Pub Chameleon participants as OBS sources](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-chameleon.png)
+
+![Automations rule sets and the recording filename](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-automations.png)
+
+![YouTube upload settings](https://raw.githubusercontent.com/Drowbe/coffee-pub-showrunner/main/documentation/assets/showrunner-sidebar-youtube.png)
+
 See the [repository README](https://github.com/Drowbe/coffee-pub-showrunner) for requirements and
 how to get the app.
