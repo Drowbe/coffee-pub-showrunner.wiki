@@ -32,6 +32,8 @@ release and is being re-checked; see [Known issues](known-issues).
 - [Automations API](api-automations) -- let a Foundry module drive OBS through Showrunner.
 - [Automations architecture](architecture-automations) -- how the Automations
   feature is built and why.
+- [Profiles, backups and audio leveling architecture](architecture-profiles-and-audio) -- how
+  profiles are stored and switched, how backups work, and how leveling measures and adjusts volume.
 - [Design tokens](design-tokens) and [Design components](design-components)
   -- the control panel's own colors, layout tokens, and reusable UI patterns.
 

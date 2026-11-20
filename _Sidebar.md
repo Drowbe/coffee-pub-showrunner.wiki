@@ -14,6 +14,7 @@
 
 ### Architecture
 - [Automations](architecture-automations)
+- [Profiles and audio](architecture-profiles-and-audio)
 
 ### Design system
 - [Components](design-components)
