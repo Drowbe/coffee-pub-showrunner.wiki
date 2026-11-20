@@ -6,6 +6,7 @@
 - [Getting started](userguide-getting-started)
 - [Obs](userguide-obs)
 - [Chameleon](userguide-chameleon)
+- [Teleprompter](userguide-teleprompter)
 - [Configuration](userguide-configuration)
 - [Settings](userguide-settings)
 
