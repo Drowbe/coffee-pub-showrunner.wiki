@@ -8,6 +8,7 @@
 - [Chameleon](userguide-chameleon)
 - [Teleprompter](userguide-teleprompter)
 - [Configuration](userguide-configuration)
+- [Recorder](userguide-recorder)
 - [Settings](userguide-settings)
 
 ### API
